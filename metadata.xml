@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:spid="https://spid.gov.it/saml-extensions" ID="_681a637-6cd4-434f-92c3-4fed720b2ad8" entityID="https://app.incomune.online"><ds:Signature>
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference URI="#_681a637-6cd4-434f-92c3-4fed720b2ad8">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+<ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>U4OMlPjT8gOmADaF77Am39cuTtCDjFqE6pqNvWMcydw=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue>
+H0DnWNdikRFcj5ssfPDsYNTW7m//s/4nk7efgcxRn9kOO3YDgl909B0mu9rkKa43Hz9c+QViIAdl
+DF/ZzlSXot7l73OT7dSQ9qsKp6UziQkAWJ6nSzNSdKZdiTWNT/L3ZTRhhSkpdTK0UcKkQD6iZlSA
+64vhn1YpfT+AMt2Hd0ss52klZem5vFOPxFYgb6LG/dKt1z5QB/65Nj5lu0SIR1wCb3Y2triv3LIb
+ChiAa5k45ERY1Y0UCrGBBKxzAQhtYnyCoAZN5Fz4SGmdzLJxocyfrh1iSA6culElxfaBpcm9L6pu
+pEg1ilXD4oeoFqSEZgoYlr0CeECMwphFEdv0+w==
+</ds:SignatureValue>
+<ds:KeyInfo>
+<ds:KeyValue>
+<ds:RSAKeyValue>
+<ds:Modulus>
+yevjZ0dmq0RrdG9dfaTAokN9mqpPVGNFbuK6sjobuz1h7j7LLe0HfZLb3j3oRnPowlvIUca7LvVf
+JUtq4crwXfq6/H0CM+B9JBAcANT4E2XD5eoHZ24aKsTemkqEjAsaL1rDOQLUTEOTe/xnVpIIW4IW
+ouu4b14cRiL+cyA7IVTs2pqSprpAyC04A2cdJ0bS6Mm0pHsUXWAXeMGBVTg2r6uHBcKhkLzo2J/W
+pgrx6nGR+DC8/MndBzmPxbeVV2juX1lbJrtMpd2mYPkZl9ItWeLd5kDffdSulfIbOL9AiGXvKka5
+jzbE53Z3Izh+lky6KBfxkoWTmEYcrZp+EJJhXw==
+</ds:Modulus>
+<ds:Exponent>AQAB</ds:Exponent>
+</ds:RSAKeyValue>
+</ds:KeyValue>
+<ds:X509Data>
+<ds:X509Certificate>
+MIID+TCCAuGgAwIBAgIUVaZibOzoskniSZFhX/Xj1rFeNgkwDQYJKoZIhvcNAQELBQAwgYsxCzAJ
+BgNVBAYTAklUMQ4wDAYDVQQIDAVJVEFMWTEOMAwGA1UEBwwFTHVzaWExETAPBgNVBAoMCEluQ29t
+dW5lMREwDwYDVQQLDAhJbkNvbXVuZTERMA8GA1UEAwwISW5Db211bmUxIzAhBgkqhkiG9w0BCQEW
+FGluZm9AaW5jb211bmUub25saW5lMB4XDTIxMDQwNzA5MzczNFoXDTIyMDQwNzA5MzczNFowgYsx
+CzAJBgNVBAYTAklUMQ4wDAYDVQQIDAVJVEFMWTEOMAwGA1UEBwwFTHVzaWExETAPBgNVBAoMCElu
+Q29tdW5lMREwDwYDVQQLDAhJbkNvbXVuZTERMA8GA1UEAwwISW5Db211bmUxIzAhBgkqhkiG9w0B
+CQEWFGluZm9AaW5jb211bmUub25saW5lMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA
+yevjZ0dmq0RrdG9dfaTAokN9mqpPVGNFbuK6sjobuz1h7j7LLe0HfZLb3j3oRnPowlvIUca7LvVf
+JUtq4crwXfq6/H0CM+B9JBAcANT4E2XD5eoHZ24aKsTemkqEjAsaL1rDOQLUTEOTe/xnVpIIW4IW
+ouu4b14cRiL+cyA7IVTs2pqSprpAyC04A2cdJ0bS6Mm0pHsUXWAXeMGBVTg2r6uHBcKhkLzo2J/W
+pgrx6nGR+DC8/MndBzmPxbeVV2juX1lbJrtMpd2mYPkZl9ItWeLd5kDffdSulfIbOL9AiGXvKka5
+jzbE53Z3Izh+lky6KBfxkoWTmEYcrZp+EJJhXwIDAQABo1MwUTAdBgNVHQ4EFgQUZ5S1le5/Qvcp
+9D+ZEm9IYUWiqSIwHwYDVR0jBBgwFoAUZ5S1le5/Qvcp9D+ZEm9IYUWiqSIwDwYDVR0TAQH/BAUw
+AwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAV9oKUn25kY6mczPnaQdjSZhabYfUJ7lo/awv1rtsMQd/
+K6sZRu6dA+6Vv13sY1yt60nvX1bnMuUsnjnPBEuLcZ5AR5t1gCqflxhI/vFQnxLG+NU4jOwPIf+b
+D7TdlDufSyewhuCfDkjSX1xoqn4C+rgbIJrEl15JzYUvZSUst2kpKFAp89Q78a1+pVreiwdjinZr
+/YjOg1p8IkPT1uAbTgeCEuvVsvpIftb9blmIruxxEYbuFkTN860fkzq429pGf6JZEedMePpIdwxS
+W62aacOfdhqON6X4qB9b0MxYI1kwkITZJaUpLchbhzs8E3lmJAbj36pG1lwzCp2dkOcaww==
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+</ds:Signature>
+   <md:SPSSODescriptor AuthnRequestsSigned="true" WantAssertionsSigned="true" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+      <md:KeyDescriptor use="signing">
+         <ds:KeyInfo>
+            <ds:X509Data>
+               <ds:X509Certificate>MIID+TCCAuGgAwIBAgIUVaZibOzoskniSZFhX/Xj1rFeNgkwDQYJKoZIhvcNAQEL
+BQAwgYsxCzAJBgNVBAYTAklUMQ4wDAYDVQQIDAVJVEFMWTEOMAwGA1UEBwwFTHVz
+aWExETAPBgNVBAoMCEluQ29tdW5lMREwDwYDVQQLDAhJbkNvbXVuZTERMA8GA1UE
+AwwISW5Db211bmUxIzAhBgkqhkiG9w0BCQEWFGluZm9AaW5jb211bmUub25saW5l
+MB4XDTIxMDQwNzA5MzczNFoXDTIyMDQwNzA5MzczNFowgYsxCzAJBgNVBAYTAklU
+MQ4wDAYDVQQIDAVJVEFMWTEOMAwGA1UEBwwFTHVzaWExETAPBgNVBAoMCEluQ29t
+dW5lMREwDwYDVQQLDAhJbkNvbXVuZTERMA8GA1UEAwwISW5Db211bmUxIzAhBgkq
+hkiG9w0BCQEWFGluZm9AaW5jb211bmUub25saW5lMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAyevjZ0dmq0RrdG9dfaTAokN9mqpPVGNFbuK6sjobuz1h
+7j7LLe0HfZLb3j3oRnPowlvIUca7LvVfJUtq4crwXfq6/H0CM+B9JBAcANT4E2XD
+5eoHZ24aKsTemkqEjAsaL1rDOQLUTEOTe/xnVpIIW4IWouu4b14cRiL+cyA7IVTs
+2pqSprpAyC04A2cdJ0bS6Mm0pHsUXWAXeMGBVTg2r6uHBcKhkLzo2J/Wpgrx6nGR
++DC8/MndBzmPxbeVV2juX1lbJrtMpd2mYPkZl9ItWeLd5kDffdSulfIbOL9AiGXv
+Kka5jzbE53Z3Izh+lky6KBfxkoWTmEYcrZp+EJJhXwIDAQABo1MwUTAdBgNVHQ4E
+FgQUZ5S1le5/Qvcp9D+ZEm9IYUWiqSIwHwYDVR0jBBgwFoAUZ5S1le5/Qvcp9D+Z
+Em9IYUWiqSIwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAV9oK
+Un25kY6mczPnaQdjSZhabYfUJ7lo/awv1rtsMQd/K6sZRu6dA+6Vv13sY1yt60nv
+X1bnMuUsnjnPBEuLcZ5AR5t1gCqflxhI/vFQnxLG+NU4jOwPIf+bD7TdlDufSyew
+huCfDkjSX1xoqn4C+rgbIJrEl15JzYUvZSUst2kpKFAp89Q78a1+pVreiwdjinZr
+/YjOg1p8IkPT1uAbTgeCEuvVsvpIftb9blmIruxxEYbuFkTN860fkzq429pGf6JZ
+EedMePpIdwxSW62aacOfdhqON6X4qB9b0MxYI1kwkITZJaUpLchbhzs8E3lmJAbj
+36pG1lwzCp2dkOcaww==</ds:X509Certificate>
+            </ds:X509Data>
+         </ds:KeyInfo>
+      </md:KeyDescriptor>
+      <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://production-incomune-api.azurewebsites.net/api/spid/logout"/>
+      <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
+      <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://production-incomune-api.azurewebsites.net/api/spid/login-success" index="0" isDefault="true"/>
+      <md:AttributeConsumingService index="1">
+         <md:ServiceName xml:lang="it">InComune</md:ServiceName>
+         <md:ServiceDescription xml:lang="it">La piattaforma che connette i cittadini alla pubblica amministrazione in modo semplice e innovativo</md:ServiceDescription>
+         <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="fiscalNumber" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="gender" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="countyOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="idCard" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="registeredOffice" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="email" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="digitalAddress" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="ivaCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="placeOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="companyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="mobilePhone" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="address" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+         <md:RequestedAttribute Name="expirationDate" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+      </md:AttributeConsumingService>
+   </md:SPSSODescriptor>
+   <md:Organization>
+      <md:OrganizationName xml:lang="it">InComune</md:OrganizationName>
+      <md:OrganizationDisplayName xml:lang="it">InComune</md:OrganizationDisplayName>
+      <md:OrganizationURL xml:lang="it">https://incomune.online/</md:OrganizationURL>
+   </md:Organization>
+   <md:ContactPerson contactType="other">
+      <md:Extensions>
+         <spid:VATNumber>01548310299</spid:VATNumber>
+         <spid:FiscalCode>ZLUGNN84S24H620E</spid:FiscalCode>
+         <spid:Private/>
+      </md:Extensions>
+      <md:EmailAddress>info@incomune.online</md:EmailAddress>
+      <md:TelephoneNumber>+393398683106</md:TelephoneNumber>
+   </md:ContactPerson>
+   <md:ContactPerson contactType="billing">
+      <md:Extensions xmlns:fpa="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+         <fpa:CessionarioCommittente>
+            <fpa:DatiAnagrafici>
+               <fpa:IdFiscaleIVA>
+                  <fpa:IdPaese>IT</fpa:IdPaese>
+                  <fpa:IdCodice>01548310299</fpa:IdCodice>
+               </fpa:IdFiscaleIVA>
+               <fpa:Anagrafica>
+                  <fpa:Denominazione>G10 di Giovanni Zuolo</fpa:Denominazione>
+               </fpa:Anagrafica>
+            </fpa:DatiAnagrafici>
+            <fpa:Sede>
+               <fpa:Indirizzo>via Marasso</fpa:Indirizzo>
+               <fpa:NumeroCivico>1240</fpa:NumeroCivico>
+               <fpa:CAP>45020</fpa:CAP>
+               <fpa:Comune>Lusia</fpa:Comune>
+               <fpa:Provincia>RO</fpa:Provincia>
+               <fpa:Nazione>IT</fpa:Nazione>
+            </fpa:Sede>
+         </fpa:CessionarioCommittente>
+      </md:Extensions>
+      <md:Company>G10 di Giovanni Zuolo</md:Company>
+      <md:EmailAddress>infol@incomune.online</md:EmailAddress>
+      <md:TelephoneNumber>+393398683106</md:TelephoneNumber>
+   </md:ContactPerson>
+</md:EntityDescriptor>
